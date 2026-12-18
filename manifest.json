@@ -1,0 +1,17 @@
+{
+  "name": "Mama Fachri Laundry",
+  "short_name": "MF Laundry",
+  "description": "Pencatatan order, piutang, dan pendapatan Mama Fachri Laundry",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "id",
+  "theme_color": "#0F5C56",
+  "background_color": "#F5F2EB",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
